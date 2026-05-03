@@ -147,3 +147,7 @@ Regional comparative stress analysis
 Business-ready dashboard development
 
 It reflects applied analytical reasoning, structured modeling, and visualization-driven communication of complex demand behavior patterns.
+
+## Author
+
+**Saami Anware** 
